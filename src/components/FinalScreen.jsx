@@ -26,11 +26,11 @@ const FinalScreen = ({ onReplay }) => {
 
         {/* Final Message */}
         <h1 className="text-4xl font-semibold text-gray-700 mb-6">
-          Mujhe pata tha tum zyada der naraz nahi reh sakti 🥹💖
+          好多謝你仲肯見我 多謝你既愛 🥹💖
         </h1>
 
         <p className="text-2xl text-rose-600 mb-10">
-          Ab bas smiles hi smiles 🎉❤️
+          雖然你正日有野做 希望你生日玩得開心D 🎉❤️
         </p>
 
         {/* Replay */}
